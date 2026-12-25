@@ -1,0 +1,37 @@
+# Node.js and Electron
+node_modules/
+/dist/
+/out/
+/release/
+coverage/
+.cache/
+*.log
+/NeedLens*.zip
+
+# Local configuration and signing credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+
+# Local sessions, comment databases and exports
+/userData/
+/Partitions/
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.db
+*.db-*
+拾需研究*.json
+评论需求*.json
+
+# Editor and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
