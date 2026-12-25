@@ -1,12 +1,12 @@
 # Node.js and Electron
 node_modules/
-/dist/
-/out/
-/release/
+dist/
+out/
+release/
 coverage/
 .cache/
 *.log
-/NeedLens*.zip
+NeedLens*.zip
 
 # Local configuration and signing credentials
 .env
@@ -18,8 +18,8 @@ coverage/
 *.p12
 
 # Local sessions, comment databases and exports
-/userData/
-/Partitions/
+userData/
+Partitions/
 *.sqlite
 *.sqlite-*
 *.sqlite3
